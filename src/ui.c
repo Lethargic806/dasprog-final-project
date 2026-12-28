@@ -33,14 +33,14 @@ typedef enum MenuKey {
     KEY_QUIT
 } MenuKey;
 
-static const char *const menu_labels[] = {
+static const char *const MENU_LABELS[] = {
     "(T)ambah Data",
     "(U)bah Data",
     "(H)apus Data",
     "Tampi(I)kan Data",
     "(K)eluar",
 };
-static const size_t menu_count = sizeof(menu_labels) / sizeof(menu_labels[0]);
+static const size_t MENU_COUNT = sizeof(MENU_LABELS) / sizeof(MENU_LABELS[0]);
 
 static InputStatus read_input_line(const char *prompt, char *buffer, size_t buffer_size)
 {
@@ -531,11 +531,11 @@ static MenuAction action_for_index(size_t index)
 static void render_menu(size_t selected)
 {
     printf("\033[2J\033[H=== Menu Toko Bangunan ===\n\n");
-    for (size_t i = 0; i < menu_count; i++) {
+    for (size_t i = 0; i < MENU_COUNT; i++) {
         if (i == selected) {
-            printf("\033[7m> %s\033[0m\n", menu_labels[i]);
+            printf("\033[7m> %s\033[0m\n", MENU_LABELS[i]);
         } else {
-            printf("  %s\n", menu_labels[i]);
+            printf("  %s\n", MENU_LABELS[i]);
         }
     }
     printf("\nPanah Atas/Bawah + Enter, atau tekan T/U/H/I/K.\n");
@@ -572,12 +572,12 @@ static bool read_interactive_action(size_t *selected, MenuAction *out_action)
 
         MenuKey key = map_byte_to_key(byte, &raw);
         if (key == KEY_UP) {
-            *selected = (*selected == 0) ? (menu_count - 1) : (*selected - 1);
+            *selected = (*selected == 0) ? (MENU_COUNT - 1) : (*selected - 1);
             needs_redraw = true;
             continue;
         }
         if (key == KEY_DOWN) {
-            *selected = (*selected + 1) % menu_count;
+            *selected = (*selected + 1) % MENU_COUNT;
             needs_redraw = true;
             continue;
         }
@@ -622,8 +622,8 @@ static MenuAction read_plain_action(void)
 
     while (true) {
         printf("\n=== Menu Toko Bangunan ===\n");
-        for (size_t i = 0; i < menu_count; i++) {
-            printf("%s\n", menu_labels[i]);
+        for (size_t i = 0; i < MENU_COUNT; i++) {
+            printf("%s\n", MENU_LABELS[i]);
         }
 
         InputStatus status = read_input_line("Pilih menu: ", choice_buffer, sizeof(choice_buffer));
