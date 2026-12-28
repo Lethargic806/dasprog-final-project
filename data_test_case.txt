@@ -1,0 +1,30 @@
+semen|Semen Tiga Roda|Sak 50kg|65000
+semen|Semen Gresik|Sak 40kg|58000
+cat|Cat Dulux Catylac|Kaleng 5kg Putih|145000
+cat|Cat Mowilex Emulsion|Pail 20L|980000
+keramik|Keramik Roman 40x40|Dus isi 6 keping|85000
+keramik|Granit Indogress 60x60|Dus isi 4 keping|195000
+sanitasi|Kloset Duduk Toto|Warna Putih Dual Flush|1850000
+sanitasi|Kran Air Onda|Ukuran 1/2 inch|45000
+
+elektronik|Lampu LED Philips 12W|Cahaya Putih Cool Daylight|38000
+semen|Semen Padang Sak 50kg|60000
+semen|Semen Holcim|Sak 50kg|62000|extra
+|Paku Beton 5cm|Kotak 1kg|35000
+cat||Kaleng 1kg|45000
+cat|Cat Avitex|Kaleng 1kg| 5000
+cat|Cat Nippe 2000|Kaleng 1L|+5000
+cat|Cat No Drop|Kaleng 4kg|-5000
+sanitasi|Pipa PVC Rucika|Batang 4m 1/2 inch|0
+semen|Mortar Utama MU-301|Sak 40kg|65000abc
+semen|Mortar Utama MU-380|Sak 40kg|65000.5
+elektronik|Stop Kontak Broco|4 Lubang|65000 
+semen|Overflow 25 Digits|Test ERANGE|1234567890123456789012345
+semen|Overflow 40 Digits|Test trailing char|1234567890123456789012345678901234567890
+semen|Leading Zeros 34 Chars|Test truncation|0000000000000000000000000000005099
+semen|Oversized|_01_abcdefghijklmnop_02_abcdefghijklmnop_03_abcdefghijklmnop_04_abcdefghijklmnop_05_abcdefghijklmnop_06_abcdefghijklmnop_07_abcdefghijklmnop_08_abcdefghijklmnop_09_abcdefghijklmnop_10_abcdefghijklmnop_11_abcdefghijklmnop_12_abcdefghijklmnop_13_abcdefghijklmnop_14_abcdefghijklmnop_15_abcdefghijklmnop_16_abcdefghijklmnop_17_abcdefghijklmnop_18_abcdefghijklmnop_19_abcdefghijklmnop_20_abcdefghijklmnop_21_abcdefghijklmnop_22_abcdefghijklmnop_23_abcdefghijklmnop_24_abcdefghijklmnop_25_abcdefghijklmnop_26_abcdefghijklmnop_27_abcdefghijklmnop_28_abcdefghijklmnop|65000
+elektronik|Kabel NYM Eterna 2x1.5|Roll 50m|365000
+sanitasi|Lem Pipa Isarplas|Kaleng 400g|48000
+kayu|Balok Kayu|4m|50000
+Semen|Semen Tiga Roda|Sak 50kg|65000
+semen |Semen Test|Sak 50kg|65000

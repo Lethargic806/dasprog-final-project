@@ -1,0 +1,43 @@
+---
+# clang-format uses "Cpp" for both C and C++ files; it has no standalone "C" value.
+Language: Cpp
+BasedOnStyle: LLVM
+
+# Indentation and layout
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 100
+IndentCaseLabels: false
+IndentPPDirectives: None
+MaxEmptyLinesToKeep: 1
+
+# Braces: function bodies break to a new line; control statements stay attached.
+BreakBeforeBraces: Linux
+AllowShortBlocksOnASingleLine: Never
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+
+# Pointers attach to the variable name to match C declarator semantics (int *a, b;).
+PointerAlignment: Right
+SpaceBeforeParens: ControlStatements
+SpaceAfterCStyleCast: false
+
+# Predictable wrapping and clean diffs
+AlignConsecutiveAssignments: None
+AlignConsecutiveDeclarations: None
+AlignAfterOpenBracket: Align
+AlignEscapedNewlines: Left
+BinPackArguments: false
+BinPackParameters: false
+BreakBeforeBinaryOperators: None
+
+# Do not reorder includes; order can affect feature-test macros and platform headers in C.
+IncludeBlocks: Preserve
+SortIncludes: Never
+
+# Avoid mangling ASCII diagrams or structured comment blocks.
+ReflowComments: false
+InsertNewlineAtEOF: true
